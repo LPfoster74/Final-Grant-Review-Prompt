@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Final Grant Review — Upload</title>
+    <style>
+      body { font-family: Arial, sans-serif; max-width: 800px; margin: 2rem auto; padding: 1rem; }
+      label { display:block; margin-top:1rem }
+    </style>
+  </head>
+  <body>
+    <h1>Final Grant Review — Upload Files</h1>
+    <form method="post" enctype="multipart/form-data">
+      <label>SF-424 (Application for Federal Assistance)
+        <input type="file" name="sf424" required>
+      </label>
+      <label>SF-424A (Budget Summary and Categories)
+        <input type="file" name="sf424a" required>
+      </label>
+      <label>Project Narrative / SOW / Budget Narrative
+        <input type="file" name="narrative" required>
+      </label>
+      <label>
+        <input type="checkbox" name="auto"> Run automated LLM analysis (requires OPENAI_API_KEY on server)
+      </label>
+      <label>Model: <input type="text" name="model" value="gpt-4"></label>
+      <div style="margin-top:1rem">
+        <button type="submit">Generate Report</button>
+      </div>
+    </form>
+  </body>
+</html>
